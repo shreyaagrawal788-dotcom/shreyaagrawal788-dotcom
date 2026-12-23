@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi, I am Shreya Agrawal
+B.Tech student at IIIT Kota (Artificial Intelligence).
 
-<!--
-**shreyaagrawal788-dotcom/shreyaagrawal788-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring software developer exploring open-source development and building my programming fundamentals.
 
-Here are some ideas to get you started:
+Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C programming and problem-solving
+- Git and GitHub
+- Software development and debugging
+- Open-source contribution workflows
+
+Open Source
+
+I am exploring and contributing to open-source projects, learning how real-world software is developed, tested and maintained.
+
+Current Goals
+
+- Strengthen my programming fundamentals.
+- Make meaningful contributions to open-source projects.
+- Prepare for Google Summer of Code 2027.
+- Build practical software projects.
+
+Technologies & Tools
+
+- Python
+- C
+- C++
+- HTML
+- Git
+- GitHub
+- VS Code
+
+Connect With Me
+
+- GitHub: "@shreyaagrawal788-dotcom" (https://github.com/shreyaagrawal788-dotcom)
+
+---
+
+Learning, building and contributing — one step at a time.
