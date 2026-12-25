@@ -79,7 +79,7 @@ Current Goals
 
 ## GitHub Activity
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=shreyaagrawal788-dotcom&show_icons=true&theme=transparent&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=shreyaagrawal788-dotcom&show_icons=true&hide_border=true)
 
 ---
 
