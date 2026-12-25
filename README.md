@@ -3,18 +3,14 @@ B.Tech student at IIIT Kota (Artificial Intelligence).
 
 I am an aspiring software developer exploring open-source development and building my programming fundamentals.
 
-Currently Learning
+## What I am working on
 
-- C programming and problem-solving
-- Git and GitHub
-- Software development and debugging
-- Open-source contribution workflows
+- Strengthening my C and C++ fundamentals.
+- Exploring compiler development through LLVM.
+- Contributing to open-source projects.
+- Improving my problem-solving and debugging skills.
 
-Open Source
-
-I am exploring and contributing to open-source projects, learning how real-world software is developed, tested and maintained.
-
-Open Source Contributions
+## Open Source Contributions
 
 ### LLVM
 
@@ -67,7 +63,7 @@ Current Goals
 - Prepare for Google Summer of Code 2027.
 - Build practical software projects.
 
-Technologies & Tools
+## Technologies & Tools
 
 - Python
 - C
@@ -77,9 +73,13 @@ Technologies & Tools
 - GitHub
 - VS Code
 
-Connect With Me
+## Connect With Me
 
 - GitHub: "@shreyaagrawal788-dotcom" (https://github.com/shreyaagrawal788-dotcom)
+
+### GitHub Activity
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=shreyaagrawal788-dotcom&show_icons=true&theme=transparent&hide_border=true)
 
 ---
 
