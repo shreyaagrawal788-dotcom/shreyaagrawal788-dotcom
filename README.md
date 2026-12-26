@@ -1,4 +1,4 @@
-### Hi, I am Shreya Agrawal
+ch### Hi, I am Shreya Agrawal
 B.Tech student at IIIT Kota (Artificial Intelligence).
 
 I am an aspiring software developer exploring open-source development and building my programming fundamentals.
@@ -73,14 +73,14 @@ Current Goals
 - GitHub
 - VS Code
 
-## Connect With Me
-
-- GitHub: "@shreyaagrawal788-dotcom" (https://github.com/shreyaagrawal788-dotcom)
-
 ## GitHub Activity
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=shreyaagrawal788-dotcom&show_icons=true&hide_border=true)
 
+## Connect With Me
+
+- GitHub: "@shreyaagrawal788-dotcom" (https://github.com/shreyaagrawal788-dotcom)
+- Email: shreyaagrawal788@gmail.com
 ---
 
 Learning, building and contributing — one step at a time.
