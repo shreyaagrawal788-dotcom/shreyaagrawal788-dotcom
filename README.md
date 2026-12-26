@@ -1,4 +1,4 @@
-ch### Hi, I am Shreya Agrawal
+### Hi, I am Shreya Agrawal
 B.Tech student at IIIT Kota (Artificial Intelligence).
 
 I am an aspiring software developer exploring open-source development and building my programming fundamentals.
